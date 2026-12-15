@@ -1,0 +1,2 @@
+# Optional dependency for src/detect_mediapipe.py; install in an isolated venv.
+mediapipe==1.2.3
